@@ -157,6 +157,7 @@ Information is delivered in JSON format and consumed with `libcurl`.
 
 - José Pablo Barrantes
 - Santiago Eloy Céspedes Mora
+- Jorge Daniel Ulate Mora
 
 ---
 
