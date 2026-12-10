@@ -1,4 +1,4 @@
-# 🌌 Guardians of the Galaxy RRA 🦝🎧🌳
+# 🌌 Guardians of the Galaxy
 
 > Intergalactic route management system for the Guardians of the Galaxy team.  
 > **Data Structures II** project — galaxy modeling, optimal routes, and minimum spanning tree.
